@@ -1,0 +1,29 @@
+-- LIMIT
+
+SELECT A, B
+FROM TABLE
+LIMIT 1000
+;
+
+SELECT A, B, SUM(SALES) AS TOTAL_SALES
+FROM 
+(
+GROUP BY 1, 2
+LIMIT 1000
+) a
+;
+
+
+-- MODE, RIGHT
+-- MODE: 정수 나눗셈 후 나머지 반환
+-- RIGHT: 문자열 오른쪽(마지막) 글자 반환 
+-- 샘플링 사용
+
+SELECT A, B
+FROM TABLE
+WHERE MOD(INTEGER_ID, 100) = 6
+;
+
+SELECT A, B
+FROM TABLE
+WHERE RIGHT(TEXTING_ID, 1) = 'B'
