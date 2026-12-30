@@ -4,6 +4,8 @@
 
 관계형 DB와 SQL (MySQL, PostreSQL, Oracle) 쿼리 작성 학습 기록
 
+**학습 기간** 2026.05 ~ 진행 중
+
 
 **학습 목표**
 - **기본 키, 외래 키**를 활용한 테이블 설계
@@ -42,10 +44,10 @@ MySQL 표의 파일명은 교재 예제 기준입니다. 교재 배포 파일은
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 07. **데이터 추출** | LIMIT, MOD, RIGHT | `01_mode_right_sampling.sql` |
-| 08. **날짜 형식 변환** | DATE_TRUNC, EXTRACT, TO_CHAR | `03_01_transformation_timedata.sql` |
-| 09. **기간 계산** | AGE, INTERVAL, DATE_PART | `03_02_calculating_timedata.sql` |
-| 10. **시계열 추세 분석** | CASE, PARTITION BY, FIRST_VALUE | `03_03_trend_analysis.sql` |
+| 07. **데이터 추출** | LIMIT, MOD, RIGHT | [`01_mode_right_sampling.sql`](PostgreSQL/SQL데이터분석/02장_데이터_준비/query/01_mode_right_sampling.sql) |
+| 08. **날짜 형식 변환** | DATE_TRUNC, EXTRACT, TO_CHAR | [`03_01_transformation_timedata.sql`](PostgreSQL/SQL데이터분석/03장_시계열_분석/query/03_01_transformation_timedata.sql) |
+| 09. **기간 계산** | AGE, INTERVAL, DATE_PART | [`03_02_calculating_timedata.sql`](PostgreSQL/SQL데이터분석/03장_시계열_분석/query/03_02_calculating_timedata.sql) |
+| 10. **시계열 추세 분석** | CASE, PARTITION BY, FIRST_VALUE | [`03_03_trend_analysis.sql`](PostgreSQL/SQL데이터분석/03장_시계열_분석/query/03_03_trend_analysis.sql) |
 
 [데이터 준비 쿼리](PostgreSQL/SQL데이터분석/02장_데이터_준비/query/) · [시계열 분석 쿼리](PostgreSQL/SQL데이터분석/03장_시계열_분석/query/)
 
