@@ -42,10 +42,10 @@ MySQL 표의 파일명은 교재 예제 기준입니다. 교재 배포 파일은
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 07. **데이터 추출** | LIMIT, MOD, RIGHT | [`01_mode_right_sampling.sql`](PostgreSQL/SQL%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D/02%EC%9E%A5_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EC%A4%80%EB%B9%84/query/01_mode_right_sampling.sql) |
-| 08. **날짜 형식 변환** | DATE_TRUNC, EXTRACT, TO_CHAR | [`03_01_transformation_timedata.sql`](PostgreSQL/SQL%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D/03%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EB%B6%84%EC%84%9D/query/03_01_transformation_timedata.sql) |
-| 09. **기간 계산** | AGE, INTERVAL, DATE_PART | [`03_02_calculating_timedata.sql`](PostgreSQL/SQL%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D/03%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EB%B6%84%EC%84%9D/query/03_02_calculating_timedata.sql) |
-| 10. **시계열 추세 분석** | CASE, PARTITION BY, FIRST_VALUE | [`03_03_trend_analysis.sql`](PostgreSQL/SQL%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D/03%EC%9E%A5_%EC%8B%9C%EA%B3%84%EC%97%B4_%EB%B6%84%EC%84%9D/query/03_03_trend_analysis.sql) |
+| 07. **데이터 추출** | LIMIT, MOD, RIGHT | `01_mode_right_sampling.sql` |
+| 08. **날짜 형식 변환** | DATE_TRUNC, EXTRACT, TO_CHAR | `03_01_transformation_timedata.sql` |
+| 09. **기간 계산** | AGE, INTERVAL, DATE_PART | `03_02_calculating_timedata.sql` |
+| 10. **시계열 추세 분석** | CASE, PARTITION BY, FIRST_VALUE | `03_03_trend_analysis.sql` |
 
 [데이터 준비 쿼리](PostgreSQL/SQL데이터분석/02장_데이터_준비/query/) · [시계열 분석 쿼리](PostgreSQL/SQL데이터분석/03장_시계열_분석/query/)
 
